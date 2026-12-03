@@ -88,6 +88,8 @@
   .portrait .badge .roles { font-weight: 700; color: var(--text); }
   .portrait .badge .badge-org { color: var(--muted); }
   .portrait .badge b { color: var(--accent2); }
+  .portrait .badge a:hover b, .inline-link:hover { text-decoration: underline; }
+  .inline-link b { color: var(--accent2); }
   @media (max-width: 860px) {
     .hero .wrap { grid-template-columns: 1fr; }
     .portrait { order: -1; }
@@ -257,7 +259,7 @@
     </div>
     <div class="portrait">
       <img src="assets/avatar.jpg" alt="Portrait of Nguyễn Huỳnh Quý Nam">
-      <div class="badge"><div class="roles">Tech Lead / Senior Game Developer</div><div class="badge-org">Founder · <b>Fire Rock Studio</b></div></div>
+      <div class="badge"><div class="roles">Tech Lead / Senior Game Developer</div><div class="badge-org">Founder · <a href="https://firerock.io" target="_blank" rel="noopener"><b>Fire Rock Studio</b></a></div></div>
     </div>
   </div>
 </header>
@@ -418,7 +420,7 @@
         </p>
         <p>
           Lately I've been rebuilding how games get made with AI. The workflows I designed now handle about
-          <b>60–70% of the work</b> across dev, art, QA and live ops. I also run <b>Fire Rock Studio</b>,
+          <b>60–70% of the work</b> across dev, art, QA and live ops. I also run <a class="inline-link" href="https://firerock.io" target="_blank" rel="noopener"><b>Fire Rock Studio</b></a>,
           my own label for indie games.
         </p>
       </div>
@@ -597,6 +599,7 @@
       <a class="btn btn-primary" href="mailto:nhquynam@gmail.com">nhquynam@gmail.com</a>
       <a class="btn btn-ghost" href="tel:+84764679742">+84 76 467 9742</a>
       <a class="btn btn-ghost" href="https://github.com/namnhq" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn btn-ghost" href="https://firerock.io" target="_blank" rel="noopener">firerock.io ↗</a>
       <a class="btn btn-ghost" href="assets/CV-Nguyen-Huynh-Quy-Nam-Tech-Lead.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
     </div>
   </div>
