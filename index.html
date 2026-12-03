@@ -80,8 +80,9 @@
   .portrait { justify-self: center; position: relative; }
   .portrait img { width: 280px; height: 280px; border-radius: 50%; object-fit: cover; border: 6px solid var(--card); box-shadow: 0 0 0 2px var(--accent), 0 30px 80px rgba(0,0,0,.5); }
   .portrait .badge {
-    position: absolute; bottom: 14px; left: -10px; background: var(--card); border: 1px solid var(--line);
-    padding: 10px 14px; border-radius: 12px; font-size: 13px; box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    position: absolute; bottom: -16px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+    background: var(--card); border: 1px solid var(--line);
+    padding: 9px 16px; border-radius: 999px; font-size: 13px; box-shadow: 0 10px 30px rgba(0,0,0,.4);
   }
   .portrait .badge b { color: var(--accent2); }
   @media (max-width: 860px) {
@@ -225,7 +226,7 @@
 
 <nav>
   <div class="wrap">
-    <a href="#top" class="logo">NAM<span>.</span>NHQ</a>
+    <a href="#top" class="logo">Nam Nguyễn<span>.</span></a>
     <ul>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#about">About</a></li>
@@ -283,6 +284,17 @@
 
     <div class="grid" id="project-grid">
       <article class="card reveal" data-kind="personal">
+        <a class="art shot" href="https://play.google.com/store/apps/details?id=com.firerock.zolo.portal" target="_blank" rel="noopener" aria-label="ZOLO: Mini games with friends on Google Play"><img class="banner" src="assets/games/zolo-banner.jpg" alt="ZOLO: Mini games with friends screenshots" loading="lazy"></a>
+        <div class="bd has-icon">
+          <div class="head">
+            <img class="icon" src="assets/games/zolo-icon.png" alt="ZOLO: Mini games with friends icon" loading="lazy">
+            <div class="ttl"><h3>ZOLO: Mini games with friends</h3><div class="meta">Mini-game portal · Multiplayer</div></div>
+          </div>
+          <p>A Zing Play-style portal of quick multiplayer mini-games (Wild Kick, Link Pop and more) with daily rewards. Built client and server.</p>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.firerock.zolo.portal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.2 11.5 2.6 2.6-11.6 6.6 9-9.2zm3.8-3.9 2.9 1.7c.8.5.8 1.3 0 1.8l-2.9 1.7-2.9-2.9 2.9-2.3zM5.8 1.5l11.6 6.6-2.6 2.6-9-9.2z"/></svg>Google Play ↗</a></div>
+        </div>
+      </article>
+      <article class="card reveal" data-kind="personal">
         <a class="art shot" href="https://play.google.com/store/apps/details?id=com.firerock.towerquest" target="_blank" rel="noopener" aria-label="Last Tower: Idle Survival TD on Google Play"><img class="banner" src="assets/games/last-tower-banner.jpg" alt="Last Tower: Idle Survival TD screenshots" loading="lazy"></a>
         <div class="bd has-icon">
           <div class="head">
@@ -302,17 +314,6 @@
           </div>
           <p>Vampire Survivors-style action in space: orbit planets to fight back, outrun the angry emoji swarm and beat bosses across 30 levels in 3 sectors.</p>
           <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.game.emoji.survive.free" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.2 11.5 2.6 2.6-11.6 6.6 9-9.2zm3.8-3.9 2.9 1.7c.8.5.8 1.3 0 1.8l-2.9 1.7-2.9-2.9 2.9-2.3zM5.8 1.5l11.6 6.6-2.6 2.6-9-9.2z"/></svg>Google Play ↗</a></div>
-        </div>
-      </article>
-      <article class="card reveal" data-kind="personal">
-        <a class="art shot" href="https://play.google.com/store/apps/details?id=com.firerock.zolo.portal" target="_blank" rel="noopener" aria-label="ZOLO: Mini games with friends on Google Play"><img class="banner" src="assets/games/zolo-banner.jpg" alt="ZOLO: Mini games with friends screenshots" loading="lazy"></a>
-        <div class="bd has-icon">
-          <div class="head">
-            <img class="icon" src="assets/games/zolo-icon.png" alt="ZOLO: Mini games with friends icon" loading="lazy">
-            <div class="ttl"><h3>ZOLO: Mini games with friends</h3><div class="meta">Mini-game portal · Multiplayer</div></div>
-          </div>
-          <p>A Zing Play-style portal of quick multiplayer mini-games (Wild Kick, Link Pop and more) with daily rewards. Built client and server.</p>
-          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.firerock.zolo.portal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.2 11.5 2.6 2.6-11.6 6.6 9-9.2zm3.8-3.9 2.9 1.7c.8.5.8 1.3 0 1.8l-2.9 1.7-2.9-2.9 2.9-2.3zM5.8 1.5l11.6 6.6-2.6 2.6-9-9.2z"/></svg>Google Play ↗</a></div>
         </div>
       </article>
       <article class="card reveal" data-kind="personal">
@@ -346,7 +347,7 @@
         </div>
       </article>
       <article class="card reveal" data-kind="personal">
-        <div class="art g10"><small>PRODUCTIVITY</small>HT</div>
+        <div class="art" style="background:radial-gradient(circle at 50% 40%,#6366f1,#312e81)"><small>PRODUCTIVITY</small><img src="assets/games/hitask-icon.png" alt="HiTask icon" style="width:84px;height:84px;border-radius:20px;box-shadow:0 12px 30px rgba(0,0,0,.35)"></div>
         <div class="bd">
           <h3>HiTask</h3>
           <div class="meta">Web app · Task management</div>
@@ -371,7 +372,7 @@
         </div>
       </article>
       <article class="card reveal" data-kind="work">
-        <div class="art g12"><small>WEB AR · TV SHOW</small>MV</div>
+        <div class="art shot"><img class="banner" src="assets/games/moneyverse-banner.jpg" alt="Moneyverse gameplay screenshots" loading="lazy"><small>WEB AR · TV SHOW</small></div>
         <div class="bd">
           <h3>Moneyverse: Asteroid Shooter</h3>
           <div class="meta">ONKY · VTV game show · Web AR · Three.js</div>
