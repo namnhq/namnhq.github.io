@@ -80,10 +80,13 @@
   .portrait { justify-self: center; position: relative; }
   .portrait img { width: 280px; height: 280px; border-radius: 50%; object-fit: cover; border: 6px solid var(--card); box-shadow: 0 0 0 2px var(--accent), 0 30px 80px rgba(0,0,0,.5); }
   .portrait .badge {
-    position: absolute; bottom: -16px; left: 50%; transform: translateX(-50%); white-space: nowrap;
+    position: absolute; bottom: -30px; left: 50%; transform: translateX(-50%); white-space: nowrap;
     background: var(--card); border: 1px solid var(--line);
-    padding: 9px 16px; border-radius: 999px; font-size: 13px; box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    padding: 9px 18px; border-radius: 16px; font-size: 13px; line-height: 1.5; text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,.4);
   }
+  .portrait .badge .roles { font-weight: 700; color: var(--text); }
+  .portrait .badge .badge-org { color: var(--muted); }
   .portrait .badge b { color: var(--accent2); }
   @media (max-width: 860px) {
     .hero .wrap { grid-template-columns: 1fr; }
@@ -241,7 +244,7 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="eyebrow mono">Tech Lead / Senior Game Developer · Ho Chi Minh City</div>
+      <div class="eyebrow mono">Full-stack game developer · Ho Chi Minh City</div>
       <h1>Hi, I'm Nam.<br>I build games <em>end to end</em>, from the engine to the server.</h1>
       <p class="lead">
         10+ years shipping mobile and web games: engine-level work in Cocos2d-x and Unity,
@@ -254,7 +257,7 @@
     </div>
     <div class="portrait">
       <img src="assets/avatar.jpg" alt="Portrait of Nguyễn Huỳnh Quý Nam">
-      <div class="badge">Founder · <b>Fire Rock Studio</b></div>
+      <div class="badge"><div class="roles">Tech Lead / Senior Game Developer</div><div class="badge-org">Founder · <b>Fire Rock Studio</b></div></div>
     </div>
   </div>
 </header>
